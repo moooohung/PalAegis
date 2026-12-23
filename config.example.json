@@ -1,0 +1,178 @@
+{
+  "rest_api": {
+    "host": "127.0.0.1",
+    "port": 8212,
+    "user": "admin",
+    "password": "",
+    "poll_interval_active": 0.8,
+    "poll_interval_idle": 2.0
+  },
+  "detection": {
+    "speed_threshold": 65000.0,
+    "z_ascent_threshold": 80000.0,
+    "z_undermap_threshold": -80000.0,
+    "teleport_threshold": 15000.0,
+    "teleport_grace_seconds": 5.0,
+    "initial_login_grace_seconds": 15.0,
+    "strike_decay_seconds": 60.0,
+    "strikes_required": 5,
+    "auto_ban": true,
+    "ban_reason_template": "PalAegis Anti-Cheat: {reason}"
+  },
+  "paldefender_rules": {
+    "pickup_distance_max": 1500.0,
+    "treasure_distance_max": 1500.0,
+    "interaction_distance_max": 5000.0,
+    "pve_damage_ban_threshold": 3000000,
+    "pvp_pal_damage_max": 1000,
+    "pvp_building_damage_max": 100,
+    "foliage_damage_min_interval_sec": 0.1,
+    "oilrig_box_locktime_sec": 300,
+    "pal_rules": {
+      "max_level": 80,
+      "max_rank": 5,
+      "max_iv": 100,
+      "max_soul_upgrade": 20,
+      "disallow_tower_boss": true
+    }
+  },
+  "ipc": {
+    "uds_socket_path": "/palworld/security/pal_aegis.sock",
+    "socket_permissions": "0666"
+  },
+  "discord": {
+    "webhook_url": "",
+    "notify_on_warning": true,
+    "notify_on_ban": true,
+    "notify_on_shim_status": true
+  },
+  "admin_whitelist": [],
+  "save_audit": {
+    "enabled": true,
+    "pst_api_url": "http://127.0.0.1:8080",
+    "poll_interval_seconds": 60.0,
+    "max_stack_threshold": 9999,
+    "rapid_item_increase_threshold": 5000,
+    "money_surge_threshold": 10000000,
+    "money_max_cap": 500000000,
+    "dogcoin_surge_threshold": 5000,
+    "common_resource_exempt": [
+      "Wood",
+      "Stone",
+      "Fiber",
+      "Ore",
+      "Pal_crystal_s",
+      "Arrow",
+      "RoughBullet",
+      "HandgunBullet",
+      "RifleBullet",
+      "ShotgunBullet",
+      "MachingunBullet",
+      "AssaultRifleBullet",
+      "IronIngot",
+      "StealIngot",
+      "CopperIngot",
+      "Cement",
+      "Polymer",
+      "Baked_Berry",
+      "Charcoal",
+      "Sulfur",
+      "Coal",
+      "CrudeOil",
+      "Plasteel",
+      "PalFluid",
+      "Bone",
+      "Leather",
+      "Wool",
+      "Horn",
+      "ElectricOrgan",
+      "FlameOrgan",
+      "IceOrgan",
+      "PalSphere",
+      "PalSphere_Mega",
+      "PalSphere_Giga",
+      "PalSphere_Tera",
+      "PalSphere_Master",
+      "PalSphere_Legend",
+      "PalSphere_Ultimate"
+    ],
+    "monitored_rare_items": [
+      "palsphere_legend",
+      "palsphere_master",
+      "dogcoin",
+      "palupgradestone",
+      "machineparts2",
+      "blueprint_assaultrifle_5",
+      "blueprint_rocketlauncher_5",
+      "ancient_materials"
+    ],
+    "action": "log_and_notify",
+    "use_inotify": true,
+    "save_watch_dir": "",
+    "debounce_seconds": 2.0
+  },
+  "hibernation": {
+    "enabled": true,
+    "idle_metrics_interval": 10.0
+  },
+  "server_reboot_announcement": {
+    "enabled": false,
+    "delay_seconds": 3.0,
+    "message": ""
+  },
+  "welcome_announcement": {
+    "enabled": true,
+    "delay_seconds": 3.0,
+    "interval_seconds": 1.0,
+    "messages": [
+      "{nickname}님, 서버에 접속하신 것을 환영합니다.",
+      "서버 규칙을 준수해주세요."
+    ]
+  },
+  "combat_defense": {
+    "enabled": true,
+    "max_damage_threshold": 3000000,
+    "min_attack_interval_ms": 20,
+    "instant_ban_on_damage_hack": true,
+    "kill_aura_max_targets_per_100ms": 16,
+    "max_interaction_distance": 5000.0
+  },
+  "base_defense": {
+    "enabled": true,
+    "protect_palbox": true,
+    "protect_guild_chests": true,
+    "action": "drop_and_warn"
+  },
+  "chat_defense": {
+    "enabled": true,
+    "prevent_admin_password_in_chat": true,
+    "max_message_length": 256,
+    "banned_names": [
+      "Admin",
+      "Administrator",
+      "Server",
+      "Pocketpair"
+    ]
+  },
+  "guild_defense": {
+    "enabled": true,
+    "prevent_unauthorized_guild_join": true,
+    "protect_locked_chests": true,
+    "max_dismantle_per_sec": 8
+  },
+  "world_defense": {
+    "enabled": true,
+    "tree_destruction_min_interval_ms": 25,
+    "max_capture_power_level": 12
+  },
+  "booth_defense": {
+    "enabled": true,
+    "block_pal_drop": true,
+    "pal_absolute_min_price": 1000,
+    "pal_min_price_rate": 1.0,
+    "item_min_price_rate": 1.0,
+    "warning_message": "⚠️ 적정가 미만으로는 가판대에 등록할 수 없습니다.",
+    "pal_drop_warning_message": "⚠️ 팰을 바닥에 버릴 수 없습니다. 거래는 가판대를 이용해주세요."
+  },
+  "log_file": "security.log"
+}

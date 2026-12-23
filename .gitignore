@@ -1,0 +1,26 @@
+# Runtime configuration & secrets
+config.json
+.env
+*.env
+
+# Built binaries & shared libraries
+palaegis-go/palaegis
+palaegis-go/palaegis-arm64
+palaegis-go/palaegis_arm64
+palaegis-go/palaegis-linux
+palaegis-go/palaegis.exe
+palaegis-go/build/
+*.so
+*.exe
+
+# Runtime logs, sockets & data
+*.log
+*.sock
+*.lock
+data/
+pst_data/
+pst/
+
+# OS / editor
+.DS_Store
+Thumbs.db

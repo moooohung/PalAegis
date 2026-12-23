@@ -1,0 +1,17 @@
+[Unit]
+Description=PalAegis Real-Time Security & Anti-Cheat Daemon
+After=network.target docker.service
+Wants=docker.service
+
+[Service]
+Type=simple
+User=palworld
+WorkingDirectory=/opt/palaegis
+ExecStart=/opt/palaegis/palaegis
+Restart=always
+RestartSec=5s
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
